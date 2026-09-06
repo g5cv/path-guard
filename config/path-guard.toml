@@ -1,0 +1,10 @@
+# Defaults for the PATH guard. Values are read as plain strings.
+
+# Run the missing-directory pass and include it in the report.
+report_missing = true
+
+# Directory separator. Only ":" is accepted on POSIX systems.
+separator = ":"
+
+# Exit 1 when duplicates or missing directories are found.
+status_on_findings = true
