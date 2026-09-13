@@ -1,0 +1,5 @@
+{
+  "sample_path": "/usr/local/bin:/usr/bin:/bin:/usr/local/bin:/opt/missing/bin",
+  "expected_clean": "/usr/local/bin:/usr/bin:/bin:/opt/missing/bin",
+  "expected_missing": "/opt/missing/bin"
+}
